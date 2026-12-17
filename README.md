@@ -20,9 +20,10 @@
 
 # 📜 List of Main Repositories
 
-| #  | Repository                                                             | Description                                                                                                                               | Field of Application    | Authors                                              | Tutor               |
-| :-: | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- | ---------------------------------------------------- | ------------------- |
-| 1  | [Dynamic Seism](https://github.com/MiguelRivera94/dynamic_seism)      | Interactive software for calculating the dynamic magnification of single degree of freedom systems in the elastic and inelastic range based on the predominant frequency content of seismic records | Structural Engineering | Msc (c) Eng. Miguel Rivera<br>Msc (c) Eng. Daniel Escorza | [Msc. Eng. Carlos Celi](https://github.com/Normando1945) |
+| # | Repository | Description | Field of Application | Authors | Tutor |
+| :-: | --- | --- | --- | --- | --- |
+| 1 | [Dynamic Seism](https://github.com/MiguelRivera94/dynamic_seism) | Interactive software for calculating the dynamic magnification of single-degree-of-freedom systems in the elastic and inelastic range based on the predominant frequency content of seismic records. | Structural Engineering | MSc. Eng. Miguel Rivera<br>MSc. Eng. Daniel Escorza | [MSc. Eng. Carlos Celi](https://github.com/Normando1945) |
+| 2 | [Getwall](https://github.com/Gissela223/getWALL) | Design of different types of retaining walls in accordance with the AASHTO LRFD code. | Structural Engineering | Eng. Gissela Toapanta | MSc. Eng. Miguel Rivera |
 
 
 # 👨‍💻 Languages and Tools
